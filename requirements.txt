@@ -1,0 +1,4 @@
+flask>=3.0
+flask-limiter>=3.5
+groq>=1.5
+python-dotenv>=1.0
